@@ -7,7 +7,7 @@ from pid import PID
 
 # Parameter PID
 KP = 0.2
-KI = 0.2
+KI = 0.5
 KD = 0.0
 
 # Parameter motor dan simulasi
